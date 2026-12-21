@@ -1,0 +1,19 @@
+# sponsoragent
+
+> Full-stack TypeScript (Node >=22, Express 5, Knex/PostgreSQL, Redis, Zod, Stripe) and SvelteKit platform for creator sponsorship audits, multi-channel sponsor matching, and drip outreach calibrated on continuous `0-100%` analog confidence (`70%` Default Usable Confidence).
+
+## Core Files
+
+- [README.md](README.md): Architecture overview, Docker Compose quickstart, and backend/frontend module breakdown.
+- [SKILL.md](SKILL.md): Agent skill guide with CLI/HTTP quickstart and `70%` Default Usable Confidence analog calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Open-source runtime attribution and outreach deliverability references.
+- [Makefile](Makefile): Development, production Compose, Knex migration/seed, build, and test targets.
+- [docker-compose.yml](docker-compose.yml): 4-service local stack (`caddy`, `backend`, `frontend`, `postgres`).
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog confidence/contention engine, and MCP server.
+- [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive browser playground for multi-silo `0-100` analog confidence.
+- [GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain): Walkthrough of multi-silo CodeGraph, DocGraph, and GTM telemetry fusion.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Live `0-100%` analog confidence and epistemic contention grader (`70%` Default Usable Confidence).
+- [Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing): Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults.
