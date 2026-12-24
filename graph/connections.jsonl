@@ -1,0 +1,9 @@
+{"from": "github:Amarel-Taylor-Scott/sponsoragent", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/sponsoragent/README.md#architecture", "to": "github:Amarel-Taylor-Scott/sponsoragent", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/sponsoragent/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/sponsoragent", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/sponsoragent/README.md#quickstart", "to": "github:Amarel-Taylor-Scott/sponsoragent", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/sponsoragent/SKILL.md", "to": "github:Amarel-Taylor-Scott/sponsoragent", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/sponsoragent/backend", "to": "github:Amarel-Taylor-Scott/sponsoragent", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/sponsoragent/backend/tsconfig.json", "to": "github:Amarel-Taylor-Scott/sponsoragent", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/sponsoragent/frontend", "to": "github:Amarel-Taylor-Scott/sponsoragent", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/sponsoragent/frontend/tsconfig.json", "to": "github:Amarel-Taylor-Scott/sponsoragent", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
